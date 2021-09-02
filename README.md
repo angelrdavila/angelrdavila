@@ -19,4 +19,8 @@
 
 
 <!--START_SECTION:waka-->
+```text
+JavaScript   3 mins          ████████████████▓░░░░░░░░   66.40 % 
+JSON         2 mins          ████████▒░░░░░░░░░░░░░░░░   33.60 % 
+```
 <!--END_SECTION:waka-->
